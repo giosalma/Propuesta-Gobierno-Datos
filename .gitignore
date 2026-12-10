@@ -1,0 +1,11 @@
+# Draw.io temporary backup files
+*.bkp
+.*drawio.bkp
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
+*.pyc
+.env

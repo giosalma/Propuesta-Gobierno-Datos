@@ -1,51 +1,25 @@
----
+# Propuesta de Gobierno de Datos y Arquitectura Empresarial
+### Enterprise Data Governance & Architecture Blueprint (DAMA-DMBOK2 & TOGAF 10)
 
-## Resumen Ejecutivo
+> 🇬🇧 [Read in English](./en/README.md) | 🇪🇸 [Leer en Español](./es/README.md)
 
-La falta de gobernanza de datos y las arquitecturas fragmentadas son la principal causa de fallos regulatorios y sobrecostos operativos en entornos corporativos. 
+[![DAMA-CDMP](https://img.shields.io/badge/DAMA--CDMP-Associate-1B365D?style=flat-square)](https://www.dama.org/)
+[![TOGAF 10](https://img.shields.io/badge/TOGAF-Enterprise%20Architecture%20Practitioner-006699?style=flat-square)](https://www.opengroup.org/togaf)
+[![Azure Data Engineer](https://img.shields.io/badge/Microsoft%20Certified-Azure%20Data%20Engineer-0078D4?style=flat-square)](https://learn.microsoft.com/)
+[![Multicloud](https://img.shields.io/badge/Cloud-GCP%20%7C%20Azure%20%7C%20AWS-2E7D32?style=flat-square)](#)
 
-Con más de 25 años de experiencia profesional en el ámbito tecnológico y en la gestión de datos corporativos, me especializo en estructurar el Gobierno de Datos y la Arquitectura de Información. Integro la visión estratégica del negocio utilizando diferentes marcos de referencia (TOGAF) con las mejores prácticas internacionales de gestión del dato (DAMA-DMBOK) para transformar silos de información en activos confiables y el uso y explotación de la información (Analítica/Inteligencia Artificial) de manera segura y listos para la toma de decisiones directivas. 
+## Propósito del Repositorio / Repository Purpose
 
-### Core Competencies
-- **Gobierno de Datos:** DAMA-CDMP, Master Data Management (MDM), Calidad de Datos, Linaje y Metadatos.
-- **Arquitectura Empresarial:** TOGAF 10, Data Fabric, Modelado Conceptual y Lógico.
-- **Orquestación y Ecosistemas:** Interoperabilidad de sistemas Core, (ERPs/CRMs) hacia repositorios centralizados.
-- **Gestión Directiva:** Formación de Comités de Gobierno, definición de roles (Data Stewards/Owners) y cumplimiento regulatorio.
----
-## Arquitectura de Referencia: Ecosistema de Gobierno y MDM
+Este repositorio presenta una arquitectura de referencia marca blanca que articula **TOGAF 10** y **DAMA-DMBOK2** para transformar silos transaccionales en activos de datos gobernados, confiables y listos para Analítica Avanzada e Inteligencia Artificial. La estructura está organizada **1 a 1 con el modelo de 4 capas** y disponible íntegramente en **Español (`es/`)** e **Inglés (`en/`)**.
 
-El siguiente modelo ilustra mi enfoque arquitectónico agnóstico para resolver el caos de datos corporativos. Este diseño estandariza la extracción desde cualquier sistema transaccional (Core Bancario, Seguros, Retail, ERP) y lo somete a una estricta capa de Gobierno antes de su consumo.
+## Mapa de Capas / Architecture Roadmap
 
-![Arquitectura de Gobierno de Datos y MDM](Gobierno_Datos_Anim.drawio.svg)
+| Layer / Capa | Español (`es/`) | English (`en/`) | Status / Estado |
+| :--- | :--- | :--- | :--- |
+| **00. Transversal** | [Marco de Gobierno Corporativo](./es/00-marco-gobierno-corporativo/README.md) | [Corporate Governance Framework](./en/00-corporate-governance-framework/README.md) | ✅ Ready (ES & EN) |
+| **01. Layer 1** | [Sistemas Core y Contratos de Datos](./es/01-sistemas-core-y-contratos-datos/) | [Core Systems & Data Contracts](./en/01-core-systems-data-contracts/) | ⏳ Planned |
+| **02. Layer 2** | [Integración y Data Fabric](./es/02-integracion-data-fabric/) | [Integration & Data Fabric](./en/02-integration-data-fabric/) | ⏳ Planned |
+| **03. Layer 3** | [Gobierno de Datos Centralizado (DAMA-DMBOK)](./es/03-gobierno-datos-centralizado/README.md) | [Centralized Data Governance (DAMA-DMBOK)](./en/03-centralized-data-governance/README.md) | ✅ MDM, Quality & PoC Ready / ⏳ Catalog & Lineage Next |
+| **04. Layer 4** | [Consumo Analítico y Regulatorio](./es/04-consumo-analitico-y-regulatorio/) | [Analytics, AI & Regulatory Consumption](./en/04-analytics-ai-regulatory-consumption/) | ⏳ Planned (Azure) |
 
----
-## Data Governance Framework (Metodología Operativa)
-
-Para que la arquitectura tecnológica funcione, implemento un marco de trabajo basado en procesos y personas (Framework DAMA), asegurando la adopción organizacional y el retorno de inversión.
-
-### 1. Estructura Organizacional de Datos
-* **Comité Ejecutivo de Datos:** Acompañamiento a la alta gerencia (C-Level) para alinear las iniciativas de datos con los objetivos de rentabilidad y cumplimiento del negocio.
-* **Definición de Roles:** Asignación y capacitación de *Data Owners* (responsables de negocio) y *Data Stewards* (custodios técnicos y operativos) para garantizar la responsabilidad sobre la información crítica.
-
-### 2. Gestión de Datos Maestros (Master Data Management - MDM)
-* Identificación de las entidades críticas del negocio (Ej. Clientes, Productos, Empleados).
-* Construcción del *Golden Record* (Registro Único de Verdad) para eliminar duplicidades y resolver conflictos entre los sistemas operativos.
-
-### 3. Aseguramiento de Calidad y Seguridad
-* Definición de métricas de calidad (Completitud, Exactitud, Oportunidad, Consistencia).
-* Implementación de políticas de privacidad y control de accesos basados en roles, asegurando el cumplimiento de normativas locales e internacionales de protección de la información.
----
-
-## Proof of Work: Impacto de Negocio (ROI)
-
-* **Confiabilidad Corporativa:** En despliegues recientes para ecosistemas corporativos tipo holding, la estructuración de lineamientos centralizados de MDM y gobierno de datos logró incrementar la **confiabilidad de la información en más de un 60%**.
-* **Eficiencia Operativa:** Reducción drástica de incidentes de interoperabilidad técnica al estandarizar herramientas, diccionarios de datos y marcos de trabajo a nivel transversal.
-* **Aceleración Analítica:** Al entregar datos limpios y gobernados, los equipos de desarrollo y ciencia de datos aceleraron sus tiempos de entrega de productos analíticos en más de un **80%**.
----
----
-
-## 📂 Artefactos y Documentación del Portafolio
-
-* **[01. Marco Operativo y Política de Gobierno de Datos](./01-framework-gobierno/README.md):** Estructura de comités, matriz RACI, lineamientos de seguridad Zero Trust, KPIs de impacto y decisiones pragmáticas de implementación.
-
-* **[02. Calidad de Datos y Master Data Management (MDM)](./02-calidad-y-mdm/README.md):** Modelo de arquitectura agnóstico (6 planos), caso de uso de Vista Única de Cliente, arquitectura de referencia Medallion + MDM, solución en Google Cloud (con equivalencias en Azure y AWS) y **[PoC ejecutable](./02-calidad-y-mdm/poc-calidad-mdm/README_POC.md)**.
+> **Nota de Confidencialidad / Confidentiality Note:** Todas las arquitecturas, métricas (>70 % mejora en interoperabilidad, >60 % incremento en confiabilidad y >80 % aceleración analítica) y PoCs son blueprints marca blanca basados en experiencia real, desensibilizados en cumplimiento de acuerdos NDA.
