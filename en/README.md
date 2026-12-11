@@ -8,7 +8,7 @@ Modern enterprises struggle with fragmented architectures, transactional silos, 
 
 ## 2. Reference Architecture: Data Governance & MDM Ecosystem
 
-[./assets/Data_Governance_Anim_EN.drawio.svg]
+![Reference Architecture: Data Governance & MDM Ecosystem](./assets/Data_Governance_Anim_EN.drawio.svg)
 
 ## 3. Architecture Layers & Artifacts (Aligned 1-to-1 with the Diagram)
 
