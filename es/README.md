@@ -8,7 +8,7 @@ Las organizaciones modernas enfrentan arquitecturas fragmentadas, silos transacc
 
 ## 2. Arquitectura de Referencia: Ecosistema de Gobierno y MDM
 
-![Arquitectura de Referencia - Ecosistema de Gobierno de Datos y MDM](./assets/Gobierno_Datos_Anim.drawio.svg)
+![Arquitectura de Referencia - Ecosistema de Gobierno de Datos y MDM](./assets/Gobierno_Datos_Anim_ES.drawio.svg)
 
 ## 3. Mapa de Capas y Artefactos (Alineado 1 a 1 con el Diagrama)
 

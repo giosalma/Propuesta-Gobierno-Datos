@@ -8,7 +8,7 @@ Modern enterprises struggle with fragmented architectures, transactional silos, 
 
 ## 2. Reference Architecture: Data Governance & MDM Ecosystem
 
-> *Visual reference: An English-labeled version of the animated architecture diagram will be placed in `./assets/Data_Governance_Anim_EN.drawio.svg`. In the meantime, you can inspect the Spanish reference diagram at [`../es/assets/Gobierno_Datos_Anim.drawio.svg`](../es/assets/Gobierno_Datos_Anim.drawio.svg).*
+[./assets/Data_Governance_Anim_EN.drawio.svg]
 
 ## 3. Architecture Layers & Artifacts (Aligned 1-to-1 with the Diagram)
 
